@@ -88,6 +88,7 @@ A comprehensive collection of high-quality SaaS affiliate programs, carefully or
 | Company      | Description               | Program Link                              | Commission Details        |
 | ------------ | ------------------------- | ----------------------------------------- | ------------------------- |
 | Baremetrics  | Subscription analytics    | https://affiliates.baremetrics.com/signup | 20% lifetime recurring    |
+| Two Minute Reports | Marketing reporting | https://twominutereports.com/affiliate    | 20% recurring commission  |
 | Supermetrics | Marketing data management | https://supermetrics.com/affiliate        | 20% recurring commission  |
 | Insightful   | Workforce analytics       | https://www.insightful.io/partners        | 15%+ recurring commission |
 
